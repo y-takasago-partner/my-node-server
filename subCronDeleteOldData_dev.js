@@ -16,7 +16,7 @@ const KINTONE_BASE_URL = 'https://jueaogoxsa02.cybozu.com/k/';
 const cron = require('node-cron');
 const {KintoneRestAPIClient} = require('@kintone/rest-api-client');
 
-const HOKAN_DAYS = 14;                                  // ★15日目に削除
+const HOKAN_DAYS = 7;                                  // ★15日目に削除
 
 const apiTokenJishuku = process.env.KINTONE_API_KEY_DEV;          // ★kintone 貸付自粛Web申告 APIトークン
 const apiTokenSoudan  = process.env.KINTONE_API_KEY_SODAN_DEV;    // ★kintone Web相談 APIトークン
@@ -152,7 +152,7 @@ async function deleteJishukuOldRecords() {
 // 定期削除実行（Cronタスク）の処理
 // ==========================================
 //const subCronDeleteOldData_dev = (scheduleTime = '00 1 * * *') => {
-const subCronDeleteOldData_dev = (scheduleTime = '58 11 * * *') => {
+const subCronDeleteOldData_dev = (scheduleTime = '35 18 * * *') => {
   cron.schedule(scheduleTime, async () => {
     console.log('【定期実行】スケジュール時刻（AM 1:00）になりました。連続処理を開始します。');
     console.log('--- 1. 相談レコード削除開始 ---');
