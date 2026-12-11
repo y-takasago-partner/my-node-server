@@ -16,7 +16,7 @@ const KINTONE_BASE_URL = 'https://ixfxwyw51tb5.cybozu.com/k/';
 const cron = require('node-cron');
 const {KintoneRestAPIClient} = require('@kintone/rest-api-client');
 
-const HOKAN_DAYS = 14;                                  // ★15日目に削除
+const HOKAN_DAYS = 7;                                  // ★15日目に削除
 
 const apiTokenJishuku = process.env.KINTONE_API_KEY_K3;       // ★kintone 貸付自粛Web申告 APIトークン
 const apiTokenSoudan  = process.env.KINTONE_API_KEY_SODAN_K3; // ★kintone Web相談 APIトークン
